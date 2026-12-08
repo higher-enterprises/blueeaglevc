@@ -1,0 +1,9 @@
+/* Footer only. No header or overlay rules. */
+body > footer.portfolio-footer { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:26px; padding:56px 24px 32px; text-align:center; background:var(--navy,#061d38); color:white; }
+.portfolio-footer .portfolio-footer-logo { display:block; }
+.portfolio-footer .portfolio-footer-logo img { display:block; width:132px; height:auto; filter:brightness(0) invert(1); }
+.portfolio-footer nav { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:16px 32px; }
+.portfolio-footer nav a { color:white; font-size:12px; font-weight:400; text-transform:uppercase; text-decoration:none; }
+.portfolio-footer nav a:hover { opacity:.7; }
+.portfolio-footer .portfolio-copyright { margin:0; color:#b9c6d2; font-size:12px; }
+@media(max-width:700px){body > footer.portfolio-footer {padding:40px 20px 28px;gap:22px;} .portfolio-footer nav {gap:14px 22px;} }
